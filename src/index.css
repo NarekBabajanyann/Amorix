@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --header-pink: #ffcbdd;
+}
+
+.bg-\[var\(--header-pink\)\] {
+  background-color: var(--header-pink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--header-pink);
+}
